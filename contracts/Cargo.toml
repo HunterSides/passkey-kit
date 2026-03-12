@@ -7,7 +7,7 @@ members = ["webauthn-wallet", "webauthn-wallet-interface", "webauthn-factory", "
 soroban-sdk = { version = "21.7.2" }
 serde = { version = "1", default-features = false }
 serde-json-core = { version = "0.6.0", default-features = false }
-stellar-xdr = { version = "21.2.0", default-features = false }
+stellar-xdr = { version = "22.2.0", default-features = false }
 sha256 = { version = "1.5.0" }
 ed25519-dalek = { version = "1.0.1" }
 rand = { version = "0.8.5" }
